@@ -1,0 +1,17 @@
+
+{
+  "short_name": "골프스코어",
+  "name": "GolfScore Pro",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/140/140397.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a"
+}

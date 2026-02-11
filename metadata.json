@@ -1,0 +1,7 @@
+{
+  "name": "GolfScore_Personal",
+  "description": "구글 시트를 연동한 골프 스코어 관리 및 통계 시각화 앱 (React 기반 시뮬레이션)",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
